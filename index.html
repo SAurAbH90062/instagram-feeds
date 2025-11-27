@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Instagram Feed</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">InstaMini</div>
+    <input class="search" placeholder="Search" />
+    <div class="profile-icon"><i class="ri-user-fill"></i></div>
+  </header>
+
+  <main class="container">
+    <article class="post">
+      <div class="post-header">
+        <div class="user">
+          <img src="https://images.unsplash.com/photo-1564485377539-4af72d1f6a2f?q=80&w=400&auto=format&fit=crop" alt="user">
+          <div>
+            <h4>Saurabh singh</h4>
+            <p class="location">Lucknow, India</p>
+          </div>
+        </div>
+        <button class="follow btn-outline">Follow</button>
+      </div>
+
+      <div class="post-media">
+        <img class="main-img" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop" alt="post">
+      </div>
+
+      <div class="post-actions">
+        <div class="left-actions">
+          <button class="action like-btn" aria-pressed="false"><i class="ri-heart-line"></i></button>
+          <button class="action comment-btn"><i class="ri-chat-1-line"></i></button>
+          <button class="action share-btn"><i class="ri-send-plane-line"></i></button>
+        </div>
+        <div class="right-actions">
+          <button class="action save-btn"><i class="ri-bookmark-line"></i></button>
+        </div>
+      </div>
+
+      <div class="post-stats">
+        <div class="likes"><span class="likes-count">202</span> likes</div>
+        <h3 class="caption"><strong>SAurabh_singh</strong> E-Commerce Changes: Adapt a Future</h3>
+      </div>
+
+      <div class="post-footer">
+        <small class="time">2 hours ago</small>
+      </div>
+    </article>
+  </main>
+
+  <!-- Comment modal -->
+  <div id="commentModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <h3>Comments</h3>
+      <div class="comments-list">
+        <p><strong>user1</strong> Great post!</p>
+        <p><strong>user2</strong> Nice shot 🔥</p>
+      </div>
+      <div class="comment-input">
+        <input id="commentText" placeholder="Add a comment..." />
+        <button id="sendComment">Post</button>
+      </div>
+      <button class="modal-close" id="closeModal"><i class="ri-close-line"></i></button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
